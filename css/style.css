@@ -16,3 +16,8 @@ nav a:hover,nav a[href*="paypal"]:hover,nav a[href$="license.txt"]:hover{border-
 .product-actions:has(> :nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.product-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Compact square team profiles, independent of project cards. */
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:start}.team-grid .profile-card{aspect-ratio:1;min-width:0;max-width:none;margin:0;padding:20px;display:flex;flex-direction:column;border-radius:0}.profile-card .avatar{width:64px;height:64px;border-radius:0;flex-shrink:0}.profile-card p{overflow-wrap:anywhere;margin-bottom:12px}.profile-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:auto}.profile-actions .btn{margin:0;padding:8px 3px;justify-content:center;min-height:40px;font-size:12px;border-radius:0}@media(max-width:900px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.team-grid{grid-template-columns:minmax(0,340px)}}
+
+.team-grid .profile-card{align-items:center;text-align:center;min-height:300px;gap:6px}.profile-card .avatar{width:88px;height:88px;margin-bottom:4px}.profile-card h2,.profile-card .tag{margin:0}.profile-card .tag{text-transform:none}.profile-card .language-heading{font-size:13px;margin:4px 0 0;color:var(--blue)}.profile-card .languages{font-size:12px;line-height:1.5;margin:0 0 8px}.profile-card .profile-actions{width:100%}
