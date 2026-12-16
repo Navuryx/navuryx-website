@@ -3,3 +3,16 @@ nav a:hover,nav a[href*="paypal"]:hover,nav a[href$="license.txt"]:hover{border-
 .secondary:hover{background:var(--purple);color:var(--text)}
 
 .brand{color:var(--purple)}h1,h2{color:var(--blue)}a:hover{color:var(--blue)}.btn:hover{color:var(--bg)}.secondary{color:var(--blue)}.secondary:hover{color:var(--bg)}nav a:hover{color:var(--blue)}
+
+/* Product catalog: fixed column count even with a single product. */
+.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}
+.product-grid .product-card{display:flex;flex-direction:column;min-width:0;min-height:220px;max-width:none;margin:0;padding:20px;border:1px solid var(--purple)}
+.product-card p{overflow-wrap:anywhere;margin-bottom:20px}
+.product-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:auto}
+.product-action{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 4px;border:1px solid var(--purple);color:var(--blue);background:var(--bg);font-size:13px;font-weight:600;overflow-wrap:anywhere}
+.product-action.primary{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+.product-action:hover{background:var(--purple);color:var(--bg)}
+.product-action:only-child{grid-column:1/-1}
+.product-actions:has(> :nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.product-grid{grid-template-columns:minmax(0,1fr)}}
